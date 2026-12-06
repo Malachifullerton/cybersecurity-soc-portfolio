@@ -34,34 +34,9 @@ The lab consists of three main components:
 
 ### Architecture diagram
 
-```mermaid
-flowchart TB
-    subgraph ENDPOINT["Monitored Endpoint"]
-        MAC["MacBook Air M1<br/>macOS Sequoia"]
-        AGENT["Wazuh Agent 4.14.11"]
-        MAC --> AGENT
-    end
+![Wazuh SIEM Architecture](architecture/wazuh-siem-architecture.drawio.png)
 
-    subgraph NETWORK["Private Tailscale Network"]
-        TAIL["Encrypted private connectivity"]
-    end
-
-    subgraph SERVER["Cloud VPS - Ubuntu 24.04.5 LTS"]
-        MANAGER["Wazuh Manager"]
-        INDEXER["Wazuh Indexer"]
-        DASH["Wazuh Dashboard"]
-
-        MANAGER --> INDEXER
-        INDEXER --> DASH
-    end
-
-    BROWSER["Administrator Web Browser"]
-
-    AGENT -->|"Endpoint telemetry"| TAIL
-    TAIL -->|"Private connection"| MANAGER
-    BROWSER -->|"Private dashboard access"| TAIL
-    TAIL --> DASH
-```
+[View or edit the diagram](architecture/wazuh-siem-architecture.drawio)
 
 ### Architecture explanation
 
