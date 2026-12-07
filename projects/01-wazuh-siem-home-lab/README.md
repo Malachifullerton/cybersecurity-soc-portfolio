@@ -185,6 +185,26 @@ The screenshots provide supporting evidence of the deployment and assessment pro
 
 Sensitive information, including IP addresses, usernames, credentials, tokens and private infrastructure details, has been redacted before publication.
 
+### 1. Wazuh Dashboard and Active Endpoint
+
+![Wazuh Dashboard](evidence/28-wazuh-dashboard-active-macos-endpoint.png)
+
+### 2. Wazuh Agent Status
+
+![Wazuh Agent Active](evidence/27-wazuh-macos-agent-active.png)
+
+### 3. Endpoint Monitoring Activity
+
+![Wazuh Monitoring Activity](evidence/29-wazuh-macos-monitoring-services.png)
+
+### 4. Initial Security Configuration Assessment
+
+![Initial SCA Assessment](evidence/30-macos-cis-security-assessment-overview.png)
+
+### 5. Final Security Configuration Assessment
+
+![Final SCA Assessment](evidence/52-sca-final-assessment-after-remediation.png)
+
 ## 11. Skills Demonstrated
 
 This project provided practical experience in:
