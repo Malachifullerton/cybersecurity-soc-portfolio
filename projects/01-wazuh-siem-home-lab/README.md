@@ -203,7 +203,7 @@ Sensitive information, including IP addresses, usernames, credentials, tokens an
 
 ### 5. Final Security Configuration Assessment
 
-![Final SCA Assessment](evidence/52-sca-final-assessment-after-remediation.png)
+![Final SCA Assessment](evidence/52-sca-final-assessment-after-remediation.png.png)
 
 ## 11. Skills Demonstrated
 
