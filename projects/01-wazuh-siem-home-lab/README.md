@@ -171,34 +171,34 @@ Some failed checks remained and were documented rather than applying changes tha
 
 ## 10. Evidence and Screenshots
 
-Screenshots are included to demonstrate the deployment, configuration and assessment results.
+Screenshots are included to demonstrate the deployment, endpoint onboarding, monitoring activity and Security Configuration Assessment results.
 
-Planned evidence includes:
+The evidence directory contains:
 
-- Wazuh Dashboard overview.
+- Wazuh Dashboard and connected endpoint overview.
 - Wazuh agent registration and active status.
-- Agent monitoring components.
-- Initial Security Configuration Assessment.
-- Configuration changes and verification.
-- Final Security Configuration Assessment.
+- Agent monitoring activity from Wazuh logs.
+- Initial Security Configuration Assessment results.
+- Final Security Configuration Assessment results following configuration changes.
 
-Screenshots are stored in the project evidence directory.
+The screenshots provide supporting evidence of the deployment and assessment process.
 
-Sensitive information, including IP addresses, usernames, credentials, tokens and private infrastructure details, must be redacted before publication.
+Sensitive information, including IP addresses, usernames, credentials, tokens and private infrastructure details, has been redacted before publication.
 
 ## 11. Skills Demonstrated
 
 This project provided practical experience in:
 
-- SIEM deployment and configuration.
+- SIEM deployment and configuration using Wazuh.
 - Wazuh Manager and agent administration.
 - Endpoint onboarding and monitoring.
 - Ubuntu Linux server administration.
 - Private network connectivity using Tailscale.
-- File Integrity Monitoring concepts.
-- Security Configuration Assessment.
-- CIS benchmark assessment.
+- Understanding and monitoring File Integrity Monitoring (FIM).
+- Security Configuration Assessment using Wazuh.
+- CIS benchmark assessment and interpretation.
 - Troubleshooting and technical documentation.
+Troubleshooting and technical documentation.
 
 ## 12. Conclusion and Further Development
 
