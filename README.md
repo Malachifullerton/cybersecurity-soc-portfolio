@@ -35,7 +35,7 @@ Each project will include its objectives, methodology, tools, evidence, findings
 ## Certifications & Training
 
 - [Google Cybersecurity Professional Certificate — Verify Certificate](https://coursera.org/verify/professional-cert/4TJK7NJWXYU4)
-- - [NCFE Level 3 Cyber Security Unit Certificate — View Certificate](certificates/ncfe-level-3-cybersecurity.pdf)
+- [NCFE Level 3 Cyber Security Unit Certificate — View Certificate](certificates/ncfe-level-3-cybersecurity.pdf)
 - TryHackMe — SOC Level 1 learning path (in progress)
 
 ## Current Learning Focus
