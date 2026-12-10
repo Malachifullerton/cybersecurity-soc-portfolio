@@ -24,8 +24,8 @@ This repository showcases my hands-on projects, technical investigations and sec
 
 | # | Project | Technologies | Status |
 |---|---|---|---|
-| 01 | Cloud-Hosted Wazuh SIEM Home Lab | Wazuh, Ubuntu, macOS, Tailscale | In progress |
-| 02 | Windows Endpoint Monitoring & Active Directory | Windows, Sysmon, Wazuh | Planned |
+| 01 | Cloud-Hosted Wazuh SIEM Home Lab | Wazuh, Ubuntu, macOS, Tailscale | Completed |
+| 02 | Windows Endpoint Monitoring & Active Directory | Windows, Sysmon, Wazuh | In progress |
 | 03 | Security Alert Investigation & Threat Hunting | Wazuh, security logs, MITRE ATT&CK | Planned |
 | 04 | Phishing, Malware & Network Traffic Analysis | Wireshark, VirusTotal, security analysis tools | Planned |
 | 05 | SOC Automation & Incident Response | Wazuh, TheHive, Shuffle | Planned |
