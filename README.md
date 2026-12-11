@@ -65,7 +65,11 @@ Original coursework documents and supporting documentation are included where av
 - Threat detection and hunting
 - Incident response and documentation
 
-## About
+
+
+All practical exercises are conducted in authorised or controlled lab environments. Project results and findings are documented accurately and supported by evidence.
+
+
 
 ## About
 
@@ -77,10 +81,6 @@ Through hands-on cybersecurity projects and structured training, I am developing
 
 My objective is to contribute to a Security Operations team by helping identify, investigate and respond to potential security threats.
 
-
-
-
-All practical exercises are conducted in authorised or controlled lab environments. Project results and findings are documented accurately and supported by evidence.
 
 ## Contact
 
