@@ -67,7 +67,18 @@ Original coursework documents and supporting documentation are included where av
 
 ## About
 
-I am working towards a Junior SOC Analyst / SOC Analyst Tier 1 position, developing practical blue-team skills through hands-on labs, structured learning and independent projects.
+## About
+
+I am an aspiring SOC Analyst focused on protecting organisational systems and data from cyber threats.
+
+I am a committed, hardworking and solutions-oriented individual who values established security procedures, analytical thinking and continuous professional development.
+
+Through hands-on cybersecurity projects and structured training, I am developing practical skills in security monitoring, SIEM operations, log analysis, alert investigation and incident response.
+
+My objective is to contribute to a Security Operations team by helping identify, investigate and respond to potential security threats.
+
+
+
 
 All practical exercises are conducted in authorised or controlled lab environments. Project results and findings are documented accurately and supported by evidence.
 
