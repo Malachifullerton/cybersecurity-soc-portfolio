@@ -31,7 +31,7 @@ My personal SOC projects follow a structured roadmap designed to develop practic
 | --- | --- | --- | --- |
 | 01 | [Cloud-Hosted Wazuh SIEM Home Lab](https://github.com/Malachifullerton/cybersecurity-soc-portfolio/blob/main/personal-soc-projects/01-wazuh-siem-home-lab) | Wazuh, Ubuntu, macOS, Tailscale | Completed |
 | 02 | Windows Security Monitoring & Active Directory | Windows Server 2022, Windows 11, Active Directory, Group Policy, Hyper-V, Kali Linux, Sysmon, Wazuh | In Progress |
-| 03 | SOC Alert Investigation, Detection Engineering & Threat Hunting | Wazuh, Microsoft Sentinel, KQL, Splunk, SPL, Microsoft Defender XDR, MITRE ATT&CK | Planned |
+| 03 | SOC Alert Investigation, Detection Engineering & Threat Hunting | Wazuh, Microsoft Sentinel, KQL, Microsoft Defender XDR, MITRE ATT&CK | Planned |
 | 04 | Phishing, Malware, Cloud Security & Network Traffic Analysis | Wireshark, VirusTotal, Microsoft 365 Security, Microsoft Entra ID, Microsoft Azure, Microsoft Defender | Planned |
 | 05 | SOC Automation & Incident Response | Wazuh, TheHive, Shuffle, SOAR, ticketing and incident management | Planned |
 
@@ -54,6 +54,8 @@ Planned projects represent my cybersecurity development roadmap. Technologies an
 My homelab combines cloud-hosted security infrastructure with a virtualised enterprise Windows environment.
 
 The environment is designed to support controlled security simulations, security telemetry collection, threat detection and practical SOC investigations.
+
+The long-term focus is to develop practical competence in Wazuh and the Microsoft security ecosystem, including Microsoft Sentinel, KQL, Microsoft Defender XDR and Microsoft Entra ID.
 
 ### Current Infrastructure
 
@@ -136,15 +138,15 @@ Original coursework documents and supporting documentation are included where av
 
 - Windows security monitoring and Active Directory investigations
 - Security event analysis and alert triage
-- SIEM monitoring and event correlation
-- Endpoint Detection and Response (EDR/XDR)
+- Wazuh SIEM monitoring and event correlation
+- Microsoft Sentinel
+- Kusto Query Language (KQL)
+- Microsoft Defender XDR and endpoint security
 - Detection engineering and threat hunting
-- Microsoft Sentinel and Kusto Query Language (KQL)
-- Splunk and Search Processing Language (SPL)
 - Network traffic analysis
 - Phishing and malware investigation
 - Threat intelligence and IOC enrichment
-- Cloud identity and security monitoring
+- Microsoft Entra ID and cloud security monitoring
 - Incident response, escalation and automation
 
 ## About
